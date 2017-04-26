@@ -2,6 +2,8 @@
 
 The SQR Extension for Visual Studio Code implements both syntax highlighting and code snippets. The syntax highlighting is mostly self-explanatory, but the snippets are not obvious unless you poke around inside the snippets/sqr.json file. Below are the snippets currently delivered with this extension. If you have ideas for more, please submit them via pull request, and we'll consider adding them to the package.
 
+![SQR Snippets Demo](https://www.escondido.org/Data/Sites/1/media/video/SQR_Snippets.gif)
+
 ## General Instructions
 
 Use and creation of snippets are documented on the Visual Studio Code site at https://code.visualstudio.com/docs/editor/userdefinedsnippets. To use one of the below snippets, type the prefix as shown, and IntelliSense should offer the snippet for selection (or use ctrl+space to make it pop up). Select the snippet to insert the snippet code block at the cursor. You can then tab through each placeholder variable and change the content to meet your program's needs.
